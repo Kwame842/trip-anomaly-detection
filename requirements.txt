@@ -1,0 +1,9 @@
+pandas>=1.5
+numpy>=1.24
+scikit-learn>=1.2
+fastapi>=0.95
+uvicorn[standard]>=0.20
+pyyaml
+joblib
+pytest
+python-dotenv
